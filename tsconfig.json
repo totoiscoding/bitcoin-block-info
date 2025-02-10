@@ -2,6 +2,9 @@
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src",
+    "jsx": "react-jsx",
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
     /* Visit https://aka.ms/tsconfig to read more about this file */
 
     /* Projects */
