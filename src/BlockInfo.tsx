@@ -38,16 +38,21 @@ const BlockInfo: React.FC = () => {
     if (error) return <p style={{ color: "red" }}>{error}</p>;
 
     return (
-        <div style={{ padding: "20px", border: "1px solid #ccc", borderRadius: "10px", maxWidth: "600px", margin: "20px auto" }}>
-            <h2>🚀 Bitcoin Block Explorer</h2>
-            <p><strong>🔹 Block Height:</strong> {block?.height}</p>
-            <p><strong>🔹 Block Hash:</strong> {block?.id}</p>
-            <p><strong>🔹 Timestamp:</strong> {new Date(block!.timestamp * 1000).toLocaleString()}</p>
-            <p><strong>🔹 Transactions:</strong> {block?.tx_count}</p>
-            <p><strong>🔹 Block Size:</strong> {block?.size} bytes</p>
-            <p><strong>🔹 Block Weight:</strong> {block?.weight} weight-units</p>
+        <div className="flex justify-center items-center min-h-screen bg-gray-100">
+            <div className="max-w-lg bg-white shadow-lg rounded-lg p-6 border border-gray-200">
+                <h2 className="text-2xl font-bold text-gray-800 mb-4">🚀 Bitcoin Block Explorer</h2>
+                <div className="space-y-2 text-gray-700">
+                    <p><strong className="text-gray-900">🔹 Block Height:</strong> {block?.height}</p>
+                    <p><strong className="text-gray-900">🔹 Block Hash:</strong> {block?.id}</p>
+                    <p><strong className="text-gray-900">🔹 Timestamp:</strong> {new Date(block!.timestamp * 1000).toLocaleString()}</p>
+                    <p><strong className="text-gray-900">🔹 Transactions:</strong> {block?.tx_count}</p>
+                    <p><strong className="text-gray-900">🔹 Block Size:</strong> {block?.size} bytes</p>
+                    <p><strong className="text-gray-900">🔹 Block Weight:</strong> {block?.weight} weight-units</p>
+                </div>
+            </div>
         </div>
     );
+
 };
 
 export default BlockInfo;
