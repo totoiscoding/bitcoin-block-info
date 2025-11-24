@@ -16,7 +16,7 @@ jobs:
 
     permissions:
       contents: read
-      issues: write
+      # issues: write
 
     strategy:
       matrix:
